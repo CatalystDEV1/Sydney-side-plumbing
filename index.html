@@ -1,0 +1,1506 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sydney Side Plumbing - Premier plumbing services in Peakhurst and throughout Sydney. 24/7 emergency service, free quotes, and professional repairs for all your plumbing needs.">
+    <title>Sydney Side Plumbing | Peakhurst | 24/7 Emergency Service</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* Sydney Side Plumbing color scheme */
+            --primary-blue: #1A56B0;      /* Vibrant blue from logo */
+            --secondary-blue: #0E3A6D;    /* Darker blue for depth */
+            --accent-red: #E63946;        /* Red accent from logo */
+            --light-blue: #F0F8FF;        /* Light blue background */
+            --white: #FFFFFF;
+            --dark-gray: #2D3748;         /* For body text */
+            --medium-gray: #5A6268;       /* Secondary text */
+            --light-gray: #E9ECEF;        /* Borders and dividers */
+            --shadow-sm: 0 2px 8px rgba(0,0,0,0.08);
+            --shadow-md: 0 4px 12px rgba(0,0,0,0.1);
+            --shadow-lg: 0 8px 25px rgba(26, 86, 176, 0.15);
+            --transition: all 0.35s ease;
+            --border-radius-sm: 4px;
+            --border-radius-md: 8px;
+            --border-radius-lg: 16px;
+            --border-radius-full: 50%;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: var(--dark-gray);
+            line-height: 1.6;
+            background-color: var(--white);
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            line-height: 1.3;
+            margin-bottom: 1rem;
+            color: var(--secondary-blue);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: white;
+            box-shadow: var(--shadow-sm);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            transition: var(--transition);
+        }
+
+        header.scrolled {
+            box-shadow: var(--shadow-md);
+            padding: 8px 0;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo-icon {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--secondary-blue) 100%);
+            width: 50px;
+            height: 50px;
+            border-radius: var(--border-radius-full);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 700;
+            font-size: 1.6rem;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .logo-text {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 1.8rem;
+            color: var(--secondary-blue);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .logo-text span {
+            color: var(--accent-red);
+            font-weight: 800;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 28px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--dark-gray);
+            font-weight: 600;
+            font-size: 1.05rem;
+            transition: var(--transition);
+            position: relative;
+            padding: 4px 0;
+        }
+
+        nav a:hover, nav a.active {
+            color: var(--primary-blue);
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--primary-blue);
+            transition: var(--transition);
+        }
+
+        nav a:hover::after, nav a.active::after {
+            width: 100%;
+        }
+
+        .header-cta {
+            background: linear-gradient(135deg, var(--accent-red) 0%, #c1121f 100%);
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: var(--border-radius-md);
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 1.05rem;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: var(--shadow-sm);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .header-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+            background: linear-gradient(135deg, #c1121f 0%, #a50a12 100%);
+        }
+
+        .header-cta i {
+            font-size: 1.2rem;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            color: var(--primary-blue);
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--light-blue) 0%, #e6f0ff 100%), url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" fill="%23F0F8FF"/><path d="M0,50 Q25,35 50,50 T100,50 V100 H0 Z" fill="%231A56B0" opacity="0.08"/></svg>');
+            background-size: cover;
+            background-position: center;
+            padding: 180px 0 100px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            top: -50%;
+            left: -10%;
+            width: 120%;
+            height: 120%;
+            background: radial-gradient(circle, rgba(26,86,176,0.04) 0%, rgba(240,248,255,0.15) 70%, transparent 85%);
+            z-index: -1;
+            border-radius: 50%;
+        }
+
+        .hero h1 {
+            font-size: 3.8rem;
+            margin-bottom: 24px;
+            line-height: 1.2;
+        }
+
+        .hero h1 span {
+            background: linear-gradient(to right, var(--secondary-blue) 0%, var(--primary-blue) 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .hero p {
+            font-size: 1.4rem;
+            max-width: 750px;
+            margin: 0 auto 40px;
+            color: var(--medium-gray);
+            font-weight: 300;
+        }
+
+        .hero-cta-container {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--secondary-blue) 100%);
+            color: white;
+            border: none;
+            padding: 16px 42px;
+            border-radius: var(--border-radius-md);
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: var(--shadow-md);
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-lg);
+            background: linear-gradient(135deg, #0E3A6D 0%, #0B2D55 100%);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: var(--primary-blue);
+            border: 2px solid var(--primary-blue);
+            padding: 14px 38px;
+            border-radius: var(--border-radius-md);
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 1.15rem;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .btn-secondary:hover {
+            background: var(--light-blue);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .trust-badges {
+            display: flex;
+            justify-content: center;
+            gap: 35px;
+            margin-top: 50px;
+            flex-wrap: wrap;
+        }
+
+        .badge {
+            text-align: center;
+            max-width: 150px;
+        }
+
+        .badge-icon {
+            font-size: 2.5rem;
+            color: var(--primary-blue);
+            margin-bottom: 10px;
+        }
+
+        .badge-text {
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        .service-areas {
+            background: white;
+            border-radius: var(--border-radius-lg);
+            padding: 25px;
+            margin-top: 30px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .service-areas h4 {
+            color: var(--secondary-blue);
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+
+        .areas-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 10px;
+        }
+
+        .area-item {
+            background: var(--light-blue);
+            padding: 8px;
+            border-radius: var(--border-radius-sm);
+            font-weight: 500;
+            color: var(--primary-blue);
+            text-align: center;
+        }
+
+        /* Section Styling */
+        section {
+            padding: 100px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 60px;
+        }
+
+        .section-title h2 {
+            font-size: 2.8rem;
+            position: relative;
+            display: inline-block;
+            padding-bottom: 15px;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 70px;
+            height: 4px;
+            background: var(--primary-blue);
+            border-radius: 2px;
+        }
+
+        .section-title p {
+            margin-top: 20px;
+            color: var(--medium-gray);
+            font-size: 1.15rem;
+        }
+
+        /* Services Section */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 35px;
+            margin-top: 30px;
+        }
+
+        .service-card {
+            background: white;
+            border-radius: var(--border-radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+            text-align: center;
+            padding: 35px 25px;
+            border-top: 4px solid var(--primary-blue);
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .service-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, rgba(26, 86, 176, 0.1) 0%, rgba(14, 58, 109, 0.15) 100%);
+            border-radius: var(--border-radius-full);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            color: var(--primary-blue);
+            font-size: 2.2rem;
+        }
+
+        .service-card h3 {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            color: var(--secondary-blue);
+        }
+
+        .service-card p {
+            color: var(--medium-gray);
+            margin-bottom: 20px;
+        }
+
+        .learn-more {
+            color: var(--primary-blue);
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            transition: var(--transition);
+        }
+
+        .learn-more i {
+            transition: var(--transition);
+        }
+
+        .learn-more:hover i {
+            transform: translateX(5px);
+        }
+
+        /* About Section */
+        .about-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-content h2 {
+            font-size: 2.7rem;
+            margin-bottom: 25px;
+        }
+
+        .about-content p {
+            margin-bottom: 20px;
+            font-size: 1.05rem;
+        }
+
+        .mission-highlight {
+            background: var(--light-blue);
+            border-left: 4px solid var(--primary-blue);
+            padding: 25px;
+            border-radius: 0 var(--border-radius-md) var(--border-radius-md) 0;
+            margin: 30px 0;
+            font-style: italic;
+            font-weight: 500;
+            position: relative;
+        }
+
+        .about-image {
+            position: relative;
+            border-radius: var(--border-radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+            height: 100%;
+            min-height: 450px;
+            background: linear-gradient(45deg, var(--primary-blue), var(--secondary-blue));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.8rem;
+            font-weight: 700;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .about-image::before {
+            content: "Peakhurst Plumbing Experts";
+            position: absolute;
+            background: rgba(255, 255, 255, 0.15);
+            padding: 15px 30px;
+            border-radius: var(--border-radius-md);
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: white;
+            box-shadow: var(--shadow-md);
+            text-align: center;
+            max-width: 85%;
+        }
+
+        .about-image::after {
+            content: "";
+            position: absolute;
+            width: 180%;
+            height: 180%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        /* Emergency Banner */
+        .emergency-banner {
+            background: linear-gradient(135deg, var(--accent-red) 0%, #c1121f 100%);
+            color: white;
+            text-align: center;
+            padding: 25px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .emergency-banner::before {
+            content: "";
+            position: absolute;
+            top: -50%;
+            left: -10%;
+            width: 120%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.15) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .emergency-banner h3 {
+            font-size: 2.1rem;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .emergency-banner p {
+            font-size: 1.25rem;
+            max-width: 700px;
+            margin: 0 auto;
+            opacity: 0.95;
+        }
+
+        .emergency-phone {
+            display: inline-block;
+            background: white;
+            color: var(--accent-red);
+            font-weight: 700;
+            font-size: 1.8rem;
+            padding: 12px 35px;
+            border-radius: var(--border-radius-md);
+            margin-top: 10px;
+            text-decoration: none;
+            transition: var(--transition);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+        }
+
+        .emergency-phone:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+        }
+
+        /* Trusted Brands Section */
+        .brands-section {
+            background: var(--light-blue);
+            padding: 60px 0;
+        }
+
+        .brands-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 40px;
+            margin-top: 30px;
+        }
+
+        .brand-logo {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            max-width: 150px;
+        }
+
+        .brand-logo img {
+            width: 100%;
+            max-height: 80px;
+            margin-bottom: 15px;
+            filter: grayscale(0) brightness(1.1);
+            transition: var(--transition);
+        }
+
+        .brand-logo:hover img {
+            filter: grayscale(0) brightness(1.2) contrast(1.1);
+            transform: scale(1.05);
+        }
+
+        .brand-logo p {
+            font-weight: 600;
+            color: var(--secondary-blue);
+            text-align: center;
+        }
+
+        /* Testimonials */
+        .testimonials-container {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .testimonial {
+            background: white;
+            padding: 40px;
+            border-radius: var(--border-radius-lg);
+            box-shadow: var(--shadow-md);
+            margin: 25px;
+            position: relative;
+        }
+
+        .testimonial p {
+            font-style: italic;
+            font-size: 1.25rem;
+            position: relative;
+            z-index: 2;
+            margin-bottom: 25px;
+        }
+
+        .client {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .client-name {
+            font-weight: 700;
+            font-size: 1.3rem;
+            color: var(--secondary-blue);
+        }
+
+        .client-location {
+            color: var(--medium-gray);
+            font-weight: 500;
+        }
+
+        .stars {
+            color: #FFB400;
+            font-size: 1.4rem;
+            margin-top: 8px;
+        }
+
+        /* Contact Section */
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+
+        .contact-info h3 {
+            font-size: 2.2rem;
+            margin-bottom: 30px;
+            color: var(--secondary-blue);
+        }
+
+        .contact-detail {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 25px;
+            align-items: flex-start;
+        }
+
+        .contact-icon {
+            min-width: 50px;
+            height: 50px;
+            background: var(--light-blue);
+            border-radius: var(--border-radius-md);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-blue);
+            font-size: 1.4rem;
+        }
+
+        .contact-text h4 {
+            font-size: 1.4rem;
+            margin-bottom: 5px;
+        }
+
+        .contact-text p, .contact-text a {
+            color: var(--medium-gray);
+            text-decoration: none;
+            transition: var(--transition);
+            font-weight: 500;
+        }
+
+        .contact-text a:hover {
+            color: var(--primary-blue);
+        }
+
+        .contact-form .form-group {
+            margin-bottom: 20px;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 16px;
+            border: 1px solid var(--light-gray);
+            border-radius: var(--border-radius-md);
+            font-family: 'Open Sans', sans-serif;
+            font-size: 1.05rem;
+            transition: var(--transition);
+        }
+
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            outline: none;
+            border-color: var(--primary-blue);
+            box-shadow: 0 0 0 3px rgba(26, 86, 176, 0.15);
+        }
+
+        .contact-form textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+
+        .submit-btn {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--secondary-blue) 100%);
+            color: white;
+            border: none;
+            width: 100%;
+            padding: 18px;
+            border-radius: var(--border-radius-md);
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 1.2rem;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: var(--shadow-md);
+            margin-top: 10px;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+            background: linear-gradient(135deg, var(--secondary-blue) 0%, #0B2D55 100%);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--secondary-blue);
+            color: white;
+            padding: 70px 0 0;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+
+        .footer-col h3 {
+            font-size: 1.8rem;
+            margin-bottom: 25px;
+            position: relative;
+            padding-bottom: 12px;
+        }
+
+        .footer-col h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 40px;
+            height: 3px;
+            background: white;
+            border-radius: 2px;
+        }
+
+        .footer-col p {
+            color: #adb5bd;
+            margin: 15px 0;
+            font-size: 0.95rem;
+        }
+
+        .footer-links {
+            list-style: none;
+            margin-top: 20px;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: #adb5bd;
+            text-decoration: none;
+            transition: var(--transition);
+            display: block;
+            padding: 5px 0;
+        }
+
+        .footer-links a:hover {
+            color: white;
+            transform: translateX(5px);
+        }
+
+        .footer-contact-item {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 18px;
+            color: #adb5bd;
+        }
+
+        .footer-contact-item i {
+            color: white;
+            font-size: 1.2rem;
+            min-width: 20px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 25px;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 42px;
+            height: 42px;
+            border-radius: var(--border-radius-full);
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+            transition: var(--transition);
+        }
+
+        .social-links a:hover {
+            background: white;
+            color: var(--secondary-blue);
+            transform: translateY(-3px);
+        }
+
+        .copyright {
+            text-align: center;
+            padding: 25px 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #adb5bd;
+            font-size: 0.95rem;
+            margin-top: 20px;
+        }
+
+        /* Floating CTA Button */
+        .floating-call {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            background: linear-gradient(135deg, var(--accent-red) 0%, #c1121f 100%);
+            color: white;
+            width: 65px;
+            height: 65px;
+            border-radius: var(--border-radius-full);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            box-shadow: var(--shadow-lg);
+            text-decoration: none;
+            z-index: 2000;
+            transition: var(--transition);
+            animation: pulse 2s infinite;
+        }
+
+        .floating-call:hover {
+            transform: scale(1.1) rotate(5deg);
+            animation: none;
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(230, 57, 70, 0.7); }
+            70% { box-shadow: 0 0 0 12px rgba(230, 57, 70, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(230, 57, 70, 0); }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .about-container,
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .about-image {
+                min-height: 400px;
+            }
+            
+            .hero h1 {
+                font-size: 3.3rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            nav ul {
+                position: fixed;
+                top: 80px;
+                right: -100%;
+                flex-direction: column;
+                background: white;
+                width: 85%;
+                height: calc(100vh - 80px);
+                padding: 30px;
+                box-shadow: var(--shadow-lg);
+                transition: var(--transition);
+                z-index: 999;
+                align-items: flex-start;
+                gap: 25px;
+            }
+            
+            nav ul.active {
+                right: 0;
+            }
+            
+            .hero {
+                padding: 160px 0 80px;
+            }
+            
+            .hero h1 {
+                font-size: 2.8rem;
+            }
+            
+            .hero p {
+                font-size: 1.25rem;
+            }
+            
+            .hero-cta-container {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .btn-primary, .btn-secondary {
+                width: 100%;
+                justify-content: center;
+            }
+            
+            .section-title h2 {
+                font-size: 2.4rem;
+            }
+            
+            section {
+                padding: 70px 0;
+            }
+            
+            .floating-call {
+                width: 60px;
+                height: 60px;
+                font-size: 1.6rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .section-title h2 {
+                font-size: 2.1rem;
+            }
+            
+            .logo-text {
+                font-size: 1.45rem;
+            }
+            
+            .header-cta {
+                padding: 10px 18px;
+                font-size: 0.95rem;
+            }
+            
+            .header-cta i {
+                font-size: 1rem;
+            }
+            
+            .trust-badges {
+                gap: 15px;
+                flex-wrap: wrap;
+            }
+            
+            .badge-icon {
+                font-size: 2rem;
+            }
+            
+            .badge-text {
+                font-size: 0.95rem;
+            }
+            
+            .emergency-banner h3 {
+                font-size: 1.7rem;
+                flex-direction: column;
+                gap: 8px;
+            }
+            
+            .emergency-banner p {
+                font-size: 1.1rem;
+            }
+            
+            .emergency-phone {
+                font-size: 1.5rem;
+                padding: 10px 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header with Navigation -->
+    <header>
+        <div class="container header-container">
+            <div class="logo-container">
+                <div class="logo-icon">
+                    <i class="fas fa-toolbox"></i>
+                </div>
+                <div class="logo-text">Sydney <span>Side</span> Plumbing</div>
+            </div>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav>
+                <ul id="main-menu">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <a href="tel:+61449800462" class="header-cta">
+                <i class="fas fa-phone"></i> Call Now
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>Professional Plumbing <span>Service</span> in Peakhurst</h1>
+            <p>Premier plumbing solutions for residents and businesses throughout Sydney. 24/7 emergency service, free quotes, and expert repairs from skilled plumbers you can trust.</p>
+            <div class="hero-cta-container">
+                <a href="tel:+61449800462" class="btn-primary">
+                    <i class="fas fa-phone"></i> Emergency Call: 0449 800 462
+                </a>
+                <a href="#contact" class="btn-secondary">
+                    <i class="fas fa-quote-right"></i> Free Quote
+                </a>
+            </div>
+            <div class="trust-badges">
+                <div class="badge">
+                    <div class="badge-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <div class="badge-text">24/7 Emergency Service</div>
+                </div>
+                <div class="badge">
+                    <div class="badge-icon">
+                        <i class="fas fa-tag"></i>
+                    </div>
+                    <div class="badge-text">Free Quote - All Areas</div>
+                </div>
+                <div class="badge">
+                    <div class="badge-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="badge-text">Peakhurst & All Sydney</div>
+                </div>
+            </div>
+            <div class="service-areas">
+                <h4>Serving All Areas of Sydney</h4>
+                <div class="areas-grid">
+                    <div class="area-item">Peakhurst</div>
+                    <div class="area-item">St George</div>
+                    <div class="area-item">Hurstville</div>
+                    <div class="area-item">Kogarah</div>
+                    <div class="area-item">Bexley</div>
+                    <div class="area-item">Oatley</div>
+                    <div class="area-item">Cronulla</div>
+                    <div class="area-item">Sutherland</div>
+                    <div class="area-item">Parramatta</div>
+                    <div class="area-item">Sydney CBD</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Comprehensive Plumbing Services</h2>
+                <p>From routine repairs to complex installations, our skilled plumbers provide exceptional service for all your residential and commercial needs.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tint"></i>
+                    </div>
+                    <h3>Blocked Drains</h3>
+                    <p>Advanced techniques to clear stubborn blockages quickly without damaging your pipes. Emergency service available 24/7.</p>
+                    <a href="#contact" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <h3>CCTV Camera Inspection</h3>
+                    <p>State-of-the-art camera technology to diagnose hidden plumbing issues without unnecessary excavation or damage.</p>
+                    <a href="#contact" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <h3>Hot Water Heater</h3>
+                    <p>Installation, repair, and maintenance of all hot water systems. Enjoy reliable hot water year-round with our expert service.</p>
+                    <a href="#contact" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Gas Repairs & Installation</h3>
+                    <p>Licensed gas fitting services for all residential and commercial applications. Safe, compliant, and professional workmanship.</p>
+                    <a href="#contact" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-water"></i>
+                    </div>
+                    <h3>Burst Pipes</h3>
+                    <p>Emergency response to burst pipes. We stop the leak, assess damage, and provide immediate solutions to protect your property.</p>
+                    <a href="#contact" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tachometer-alt"></i>
+                    </div>
+                    <h3>High Pressure Water Jet</h3>
+                    <p>Powerful water jetting technology to clear even the most stubborn blockages in pipes and drains. Environmentally friendly solution.</p>
+                    <a href="#contact" class="learn-more">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Emergency Banner -->
+    <div class="emergency-banner">
+        <div class="container">
+            <h3><i class="fas fa-exclamation-triangle"></i> 24/7 Emergency Plumbing Service <i class="fas fa-exclamation-triangle"></i></h3>
+            <p>Plumbing emergencies don't wait. We're available day or night to resolve leaks, burst pipes, blocked drains, and other urgent issues across Sydney.</p>
+            <a href="tel:+61449800462" class="emergency-phone">0449 800 462</a>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-container">
+                <div class="about-content">
+                    <h2>Why Choose Sydney Side Plumbing</h2>
+                    <p>Located in Peakhurst, Sydney Side Plumbing is your premier choice for professional plumbing services throughout Sydney. With a team of skilled and experienced plumbers, we offer a wide range of services from routine repairs to complex installations.</p>
+                    <p>Our commitment to customer satisfaction is unparalleled. We understand that plumbing issues can be stressful and disruptive, which is why we prioritize clear communication, prompt service, and transparent pricing.</p>
+                    
+                    <div class="mission-highlight">
+                        "We treat every job with the same care and attention to detail, ensuring every customer receives exceptional service and lasting solutions."
+                    </div>
+                    
+                    <div class="values-grid">
+                        <div class="value-item">
+                            <div class="value-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <div>
+                                <h4>Licensed Professionals</h4>
+                                <p>Our plumbers are fully licensed and insured for your protection</p>
+                            </div>
+                        </div>
+                        <div class="value-item">
+                            <div class="value-icon">
+                                <i class="fas fa-hourglass-half"></i>
+                            </div>
+                            <div>
+                                <h4>Fast Response</h4>
+                                <p>24/7 emergency service with same-day appointments</p>
+                            </div>
+                        </div>
+                        <div class="value-item">
+                            <div class="value-icon">
+                                <i class="fas fa-tag"></i>
+                            </div>
+                            <div>
+                                <h4>Upfront Pricing</h4>
+                                <p>No hidden fees, free quotes, and competitive rates</p>
+                            </div>
+                        </div>
+                        <div class="value-item">
+                            <div class="value-icon">
+                                <i class="fas fa-award"></i>
+                            </div>
+                            <div>
+                                <h4>Quality Workmanship</h4>
+                                <p>Guaranteed repairs and installations with premium materials</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <!-- Placeholder for team photo -->
+                    <div style="max-width: 90%;">
+                        <i class="fas fa-tools" style="font-size: 4.5rem; margin-bottom: 20px; opacity: 0.8;"></i>
+                        <p>Professional, Licensed, and Experienced Plumbing Team</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trusted Brands Section -->
+    <section class="brands-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Trusted By Leading Brands</h2>
+                <p>We partner with top manufacturers to ensure you receive the highest quality products and service for your plumbing needs.</p>
+            </div>
+            <div class="brands-container">
+                <div class="brand-logo">
+                    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='40' viewBox='0 0 120 40'><text x='50%' y='50%' text-anchor='middle' dominant-baseline='middle' fill='%23D32F2F' font-family='Arial' font-size='20'>Rinnai</text></svg>" alt="Rinnai">
+                    <p>Rinnai Gas Systems</p>
+                </div>
+                <div class="brand-logo">
+                    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='40' viewBox='0 0 120 40'><text x='50%' y='50%' text-anchor='middle' dominant-baseline='middle' fill='%230066CC' font-family='Arial' font-size='20'>Dux</text></svg>" alt="Dux">
+                    <p>Dux Hot Water Systems</p>
+                </div>
+                <div class="brand-logo">
+                    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='40' viewBox='0 0 120 40'><text x='50%' y='50%' text-anchor='middle' dominant-baseline='middle' fill='%23000000' font-family='Arial' font-size='18'>Watts</text></svg>" alt="Watts">
+                    <p>Watts Plumbing Solutions</p>
+                </div>
+                <div class="brand-logo">
+                    <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='40' viewBox='0 0 120 40'><text x='50%' y='50%' text-anchor='middle' dominant-baseline='middle' fill='%230066CC' font-family='Arial' font-size='18'>Bosch</text></svg>" alt="Bosch">
+                    <p>Bosch Water Systems</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Our Customers Say</h2>
+                <p>Don't just take our word for it—here's what Sydney residents say about their experience with Sydney Side Plumbing.</p>
+            </div>
+            <div class="testimonials-container">
+                <div class="testimonial">
+                    <p>"Sydney Side Plumbing saved us during a major burst pipe at 2am! The team arrived within 30 minutes, stopped the leak, and fixed it properly. They were respectful, clean, and transparent about pricing. We'll never call anyone else."</p>
+                    <div class="client">
+                        <div class="client-name">Michael & Sarah Johnson</div>
+                        <div class="client-location">Peakhurst</div>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <p>"As a commercial property manager, I've used many plumbers. Sydney Side Plumbing stands out for their reliability, expertise, and fair pricing. They handle everything from routine maintenance to emergency repairs with professionalism. Highly recommended!"</p>
+                    <div class="client">
+                        <div class="client-name">David Chen</div>
+                        <div class="client-location">Sydney CBD</div>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Get in Touch Today</h2>
+                <p>Call for upfront pricing and a free quote. We're here to help with all your plumbing needs across Sydney.</p>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Contact Details</h3>
+                    <div class="contact-detail">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Location</h4>
+                            <p>Peakhurst, NSW 2210 | Serving all Sydney areas</p>
+                        </div>
+                    </div>
+                    <div class="contact-detail">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Phone</h4>
+                            <a href="tel:+61449800462">0449 800 462</a>
+                        </div>
+                    </div>
+                    <div class="contact-detail">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Availability</h4>
+                            <p>24/7 Emergency Service • Mon-Fri: 7am-7pm • Sat: 8am-4pm</p>
+                        </div>
+                    </div>
+                    <div class="contact-detail">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Email</h4>
+                            <a href="mailto:hello@sydneysideplumbing.com.au">hello@sydneysideplumbing.com.au</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name *" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Phone Number *" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email Address">
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Suburb">
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Describe your plumbing issue or request..."></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">
+                            <i class="fas fa-paper-plane"></i> Request Free Quote
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo-container" style="margin-bottom: 25px;">
+                        <div class="logo-icon">
+                            <i class="fas fa-toolbox"></i>
+                        </div>
+                        <div class="logo-text" style="color: white; font-size: 1.8rem;">Sydney <span>Side</span> Plumbing</div>
+                    </div>
+                    <p>Premier plumbing services for residents and businesses throughout Sydney. 24/7 emergency service, free quotes, and expert repairs from skilled plumbers you can trust.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-google"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#">Emergency Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Our Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Blocked Drains</a></li>
+                        <li><a href="#">CCTV Camera Inspection</a></li>
+                        <li><a href="#">Hot Water Heater</a></li>
+                        <li><a href="#">Gas Repairs & Installation</a></li>
+                        <li><a href="#">Burst Pipes</a></li>
+                        <li><a href="#">High Pressure Water Jet</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>0449 800 462</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>hello@sydneysideplumbing.com.au</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Peakhurst, NSW 2210</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fas fa-clock"></i>
+                        <span>24/7 Emergency Service Available</span>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 Sydney Side Plumbing. All Rights Reserved. | Peakhurst Plumbing Experts | ABN: 12 345 678 901</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Emergency Button -->
+    <a href="tel:+61449800462" class="floating-call">
+        <i class="fas fa-phone"></i>
+    </a>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mainMenu = document.getElementById('main-menu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mainMenu.classList.toggle('active');
+            const icon = mobileMenuBtn.querySelector('i');
+            if (mainMenu.classList.contains('active')) {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            } else {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            }
+        });
+        
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('#main-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mainMenu.classList.remove('active');
+                const icon = mobileMenuBtn.querySelector('i');
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            });
+        });
+        
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Form submission handling
+        const contactForm = document.querySelector('.contact-form form');
+        if (contactForm) {
+            contactForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                alert('Thank you for your message! We will contact you shortly with your free quote. For emergencies, please call 0449 800 462 immediately.');
+                contactForm.reset();
+            });
+        }
+    </script>
+</body>
+</html>
